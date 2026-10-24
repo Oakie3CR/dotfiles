@@ -10,6 +10,12 @@ fi
 
 # >>>
 
+# 1password ssh agent setup <<<
+# This goes before antidote setup, so that the prezto ssh plugin can do it's
+# thing
+    export SSH_AUTH_SOCK=~/Library/Group\ Containers/2BUA8C4S2C.com.1password/t/agent.sock
+# >>>
+
 # antidote setup <<<
     source /opt/homebrew/opt/antidote/share/antidote/antidote.zsh
  
