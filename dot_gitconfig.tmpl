@@ -126,7 +126,7 @@
   name = Christian Rigdon
   email = {{ .email }}
 {{ if .work }}
-  signingkey = {{ onepasswordRead "op://private/Work Key/public key" }}
+  signingkey = {{ onepasswordRead "op://private/Work/public key" }}
 {{ else }}
   signingkey = {{ onepasswordRead "op://private/Home Key/public key" }}
 {{- end }}
