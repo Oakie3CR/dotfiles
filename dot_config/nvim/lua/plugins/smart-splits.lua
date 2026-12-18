@@ -1,7 +1,15 @@
 return {
   {
-    "mrjones2014/smart-splits.nvim",
+    "smart-splits-nvim/smart-splits.nvim",
+    version = "^3.0.0",
+    dependencies = {
+      { "smart-splits-nvim/backend-zellij-lua", main = "smart-splits-backend-zellij-lua" },
+    },
+    opts = {
+      mux = { backend = "smart-splits-backend-zellij-lua" },
+    },
     keys = {
+      -- move between splits
       {
         "<C-h>",
         mode = { "n", "v" },
@@ -30,6 +38,7 @@ return {
           require("smart-splits").move_cursor_right()
         end,
       },
+      -- resize splits
       {
         "<A-h>",
         mode = { "n", "v" },
