@@ -4,3 +4,4 @@ font-family = JetBrains Mono
 quit-after-last-window-closed = true
 shell-integration-features = ssh-env, ssh-terminfo
 theme = Monokai Pro
+keybind = super+,=text:ghostty +edit-config\n
